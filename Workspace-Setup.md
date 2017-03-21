@@ -6,7 +6,7 @@
     1. Start Eclipse and create a new workspace. Switch to the Git perspective and add leslie as new repository, using this url <https://github.com/mddorfli/leslie>.
     1. Import all projects into your workspace.
 
-1. **Trigger the build**
+1. **Trigger the build**\
     Right-click on `leslie/pom.xml` and run it as a maven build. This will begin the long process of downloading required maven resources.\
     This is actually a really slow process, and for me took over an hour. I don't know why.
 

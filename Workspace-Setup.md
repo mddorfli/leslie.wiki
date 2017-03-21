@@ -7,8 +7,8 @@
     1. Import all projects into your workspace.
 
 1. **Trigger the build**
-    1. Right-click on `leslie/pom.xml` and run it as a maven build. This will begin the long process of downloading required maven resources. 
-    1. Give it half an hour or so.
+    Right-click on `leslie/pom.xml` and run it as a maven build. This will begin the long process of downloading required maven resources.\
+    This is actually a really slow process, and for me took over an hour. I don't know why.
 
 1. **Setup the dev database**
     1. Manually (using pgAdminIII) create a postgresql role called 'leslie' with password 'leslie'.

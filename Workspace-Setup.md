@@ -13,8 +13,8 @@
 1. **Setup the dev database**
     1. Manually (using pgAdminIII) create a postgresql role called 'leslie' with password 'leslie'.
     1. Create a database called 'leslie', which is owned by the role 'leslie'.
-    1. Right-click on `db/build.xml` and launch it as an ant script. When prompted, select the 'DEV' context.
-    1. The database will be created, and populated with sample data.
+    1. Right-click on `db/build.xml` and launch it as an ant script. 
+    1. When prompted, select the 'DEV' context. The database will be created, and populated with sample data.
 
 1. **Launch the development app**
     1. To launch the server application, right-click on `leslie.server.app.dev/[webapp] dev server.launch` and launch it.

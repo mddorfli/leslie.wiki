@@ -7,7 +7,7 @@
 - Never pass JPA entities through to the front-end. 
     - This is because managed entities will become detached, and lazily-loaded data will not be available.
     - Even worse, if entities are modified on the front-end and then re-merged, the changes will be automatically persisted. (!!)
-    - Instead, use the `PageData` and `FormData` DTOs (data-transfer objects) and the `MappingUtility` provided.
+    - Instead, use the `PageData` and `FormData` DTOs (data-transfer objects) provided, and the `MappingUtility`.
     - (Probably this won't be possible anyway as entities aren't Serializable, but i'm just saying - don't even try.)
 
 # JPA

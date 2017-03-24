@@ -1,3 +1,5 @@
+This guide walks you through setting up the Leslie workspace environment. It fairly closely follows the [Eclipse Scout Beginners Guide](http://eclipsescout.github.io/6.0/beginners-guide.html), except that this is an existing project. Refer to the Hello World instructions in the beginners guide if you have difficulties.
+
 1. **Download Eclipse for Scout Developers**
     1. The current version (at the time of writing) is Neon.2, and the installer can be downloaded from <https://www.eclipse.org/downloads/>.
     1. Launch the installer, and select the Eclipse Scout version.

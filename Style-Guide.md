@@ -1,5 +1,6 @@
 ## Front-End
-- Localise all texts immediately, using `TEXTS.get("XYZ")`. Open `Texts.nls` to open the editor, and keep the tab open somewhere. The important thing is there should be no hard-coded strings.
+- Localize all texts immediately, using `TEXTS.get("XYZ")`. Open `Texts.nls` to open the editor, and keep the tab open somewhere. The important thing is there should be no hard-coded strings.
+- The labels of menus items which open dialogs must end with trailing dots (e.g. "Edit..."). The localization key for such items end with an underscore (e.g. `TEXTS.get("Edit_")`).
 
 ### Forms
 - When creating a new form, always create a GroupBox (called "GroupBox") directly beneath the MainBox, and nest the rest of the UI elements within it. 

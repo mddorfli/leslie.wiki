@@ -34,6 +34,8 @@
 - Avoid bulk update and bulk delete statements (e.g. `UPDATE User SET lastModified = CURRENT_TIMESTAMP`). 
     - They don't update entities in the JPA cache, so you can have your changes overridden.
     - If you have to, make sure it's the first statement in the transaction, and test it well for dirty cache issues.
+- When creating JPA entity classes, give package visibility to setters of primary key fields. 
+    - This protects them from modification, but still allows them to be tested from a package of the same name.
 
 ## Testing
 - Writing integration tests is quite easy to do, so try to write at least one test case for each service method you create. Mockito is integrated into the project, and test skeleton classes are created automatically. There are a few examples.

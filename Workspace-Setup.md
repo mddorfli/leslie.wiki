@@ -9,7 +9,7 @@ This guide walks you through setting up the Leslie workspace environment. It fai
     1. Import all projects into your workspace.
 
 1. **Trigger the build**\
-    Right-click on `leslie/pom.xml` and run it as a maven build. This will begin the long process of downloading required maven resources.\
+    Right-click on `leslie/pom.xml` and run it as a maven build (use goals `clean verify`). This will begin the long process of downloading required maven resources.\
     This is actually a really slow process, and for me took over an hour. I don't know why.
 
 1. **Setup the dev database**

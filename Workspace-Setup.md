@@ -6,7 +6,8 @@ This guide walks you through setting up the Leslie workspace environment. It fai
 
 1. **Check out the Leslie project**
     1. Start Eclipse and create a new workspace. Switch to the Git perspective and add leslie as new repository, using this url <https://github.com/mddorfli/leslie>.
-    1. Import all projects into your workspace.
+    1. Import all projects into your workspace.\
+    Note: If you are prompted to install maven plugin connectors, [do it](http://eclipsescout.github.io/6.0/beginners-guide.html#img-sdk_new_project_connector).
 
 1. **Trigger the build**\
     Right-click on `leslie/pom.xml` and run it as a maven build (use goals `clean verify`). This will begin the long process of downloading required maven resources.\

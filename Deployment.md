@@ -20,7 +20,7 @@
 
 ## Installing
 1. Download and install your favourite web container (e.g. Tomcat).
-1. For tomcat, drop your deployable war files into the `webapps` container.
+1. For tomcat, drop your deployable war files into the `webapps` folder.
 1. Give it a moment to start, and that's it, you're done.
 
 ## Notes

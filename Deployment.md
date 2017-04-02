@@ -12,11 +12,11 @@
     `java --classpath lib/liquibase.jar;lib/postgresql-42.0.0.jar liquibase.integration.commandline.Main --changeLogFile=changelogs/master.xml --contexts=PROD update`
 
 ## Building
-1. Build the wars using maven by running `leslie/pom.xml` with targets `clean verify`.
+1. Build the wars using maven by running `leslie/pom.xml` with targets `clean verify`.\
+    This step is well documented [here](https://eclipsescout.github.io/6.0/beginners-guide.html#create-war-files).
 1. The deployable .war files will be generated in \
     leslie.ui.html.app.war/target (client) and \
-    leslie.server.app.war/target (server).\
-    This step is documented [here](https://eclipsescout.github.io/6.0/beginners-guide.html#create-war-files).
+    leslie.server.app.war/target (server).
 
 ## Installing
 1. Download and install your favourite web container (e.g. Tomcat).

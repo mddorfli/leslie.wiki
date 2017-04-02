@@ -14,8 +14,8 @@
 ## Building
 1. Build the wars using maven by running `leslie/pom.xml` with targets `clean verify`.
 1. The deployable .war files will be generated in \
-    `leslie.ui.html.app.war` (client) and \
-    `leslie.server.app.war` (server).\
+    leslie.ui.html.app.war/target (client) and \
+    leslie.server.app.war/target (server).\
     This step is documented [here](https://eclipsescout.github.io/6.0/beginners-guide.html#create-war-files).
 
 ## Installing

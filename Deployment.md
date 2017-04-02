@@ -1,6 +1,6 @@
 ## Database
 1. If necessary, install PostgreSQL.\
-    Note: You can theoretically use any database you like here ([[not derby]] though). Leslie's DB technologies are portable.
+    Note: You can theoretically use any database you like here. Leslie's DB technologies are portable.
 1. Create a role called 'leslie' (default password is 'leslie'), but this is configurable in the server project's `config.ini`.
 1. Create a database called 'leslie', which is owned by the role 'leslie'.
 1. Within the 'leslie' database, create a schema called 'leslie' (also owned by 'leslie').

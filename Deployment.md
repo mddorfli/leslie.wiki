@@ -7,9 +7,9 @@
 1. Run liquibase to generate the tables. There are two easy ways to do this:
     1. Run the ant build file, with the context set to 'PROD', i.e.\
     `ant -Dcontext=PROD db/build.xml`
-    1. Run Liquibase directly from java (which is all the ant script does), i.e.\
+    1. Run Liquibase directly from java (which is all the ant script does), i.e. on linux\
     `cd db`\
-    `java --classpath lib/liquibase.jar;lib/postgresql-42.0.0.jar liquibase.integration.commandline.Main --changeLogFile=changelogs/master.xml --contexts=PROD update`
+    `java -classpath lib/liquibase.jar:lib/postgresql-42.0.0.jar:changelogs liquibase.integration.commandline.Main --changeLogFile=changelogs/master.xml --contexts=PROD update`
 
 ## Building
 1. Build the wars using maven by running `leslie/pom.xml` with targets `clean verify`.\

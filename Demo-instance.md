@@ -1,13 +1,13 @@
 A demo instance of leslie has been installed on Openshift: 
-[http://leslie-onemanband.rhcloud.com/org.leslie.ui.html](http://leslie-onemanband.rhcloud.com/org.leslie.ui.html)
+* [http://leslie-onemanband.rhcloud.com/org.leslie.ui.html](http://leslie-onemanband.rhcloud.com/org.leslie.ui.html)
 
 Currently, demo user credentials are as follows:
-- admin/manager (admin user - has all rights)
-- dra/dra (general manager - has administration permission)
-- dmi/dmi (project manager)
-- dma/dma (team member)
-- mdo/mdo (team member)
-- iza/iza (team member)
+* admin/manager (admin user - has all rights)
+* dra/dra (general manager - has administration permission)
+* dmi/dmi (project manager)
+* dma/dma (team member)
+* mdo/mdo (team member)
+* iza/iza (team member)
 
 ## Server info
 * 1GB disk space
@@ -27,3 +27,10 @@ An upstream server called `openshift` has been added. When you push code here, t
 To trigger a redeploy, use the following git command:
 
     git push openshift
+
+## Performance
+Since server resources are quite restrictive, this deployment environment is not ideal. Starting and stopping are particularly slow operations, and you may experience sluggishness with the user interface. 
+
+If the application was idling, it will take some time to restart (you will receive a server maintenance error until it starts).
+
+She's not the fastest horse in the race. Please be patient.

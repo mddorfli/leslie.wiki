@@ -3,8 +3,9 @@ Welcome to the leslie wiki!
 ***
 
 # Contents
-- [[Workspace Setup|Workspace-Setup]]
+- [[Workspace setup]]
 - [[Deployment]]
 - [[Resources]]
-- [[Style Guide]]
+- [[Style guide]]
 - [Trello board](https://trello.com/b/uaeuCf2I) (private)
+- [[Demo instance]]

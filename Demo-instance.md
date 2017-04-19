@@ -17,7 +17,7 @@ Currently, demo user credentials are as follows:
 * More info [here](https://developers.openshift.com/managing-your-applications/resource-management.html)
 
 ## Deployment
-An upstream server called `openshift` has been added. When you push code here, the following things will happen automatically:
+An upstream git repo called `openshift` has been added. When you push code here, the following things will happen automatically:
 1. The demo instance (tomcat server) is stopped.
 1. The code is recompiled on the server (without tests) and WAR files are built.
 1. The existing deployment in tomcat is removed, and the newly-built WAR files are installed on tomcat.
